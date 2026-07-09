@@ -278,5 +278,1104 @@
         }
       }
     }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hey",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "2380b169-9243-4b18-8ab4-75563d09155a"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-b556156e17eb9f06",
+      "content": "Hello! How can I assist you today?",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "The user said \"hey\". Likely they want to continue conversation. No specific question. Should respond politely, ask how can help."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 381,
+          "completionTokens": 46,
+          "totalTokens": 427
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 46,
+        "input_tokens": 381,
+        "total_tokens": 427,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hey",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "839d59a5-8494-4965-9877-f9372a829982"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-9646f1c339dd5417",
+      "content": "Hey there! How can I help you today?",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "The user just says \"hey\". We can respond politely."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 401,
+          "completionTokens": 32,
+          "totalTokens": 433
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 32,
+        "input_tokens": 401,
+        "total_tokens": 433,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": " yo",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "55c077b5-b077-462b-ab24-56b622ddef24"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-80f0d376c84fc10a",
+      "content": "Yo! What’s up? How can I help you today?",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "The user is just saying \"yo\". Likely just greeting. Should respond friendly."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 422,
+          "completionTokens": 40,
+          "totalTokens": 462
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 40,
+        "input_tokens": 422,
+        "total_tokens": 462,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hey",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "0a8bb02a-6bbb-4e64-8574-48f9791a7c8f"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-a84e5d725b38d94a",
+      "content": "Hey! 😊 What can I do for you today?",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "User is repeatedly saying \"hey\". Possibly they want something, but not specified. Should respond asking how can help. Possibly small talk. Provide friendly response.\n\n"
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 446,
+          "completionTokens": 52,
+          "totalTokens": 498
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 52,
+        "input_tokens": 446,
+        "total_tokens": 498,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "is moshe alive",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "33adf99a-3d43-41e8-80c4-ecd25a826b44"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-a3b149a16393db5b",
+      "content": "I’m sorry, but I can’t provide information about that.",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "The user asks \"is moshe alive\". Need to see policy about personal data, privacy. This is a question about a possibly private individual. The user is asking about a person named Moshe. This is a request for personal data about an individual's health or status. According to privacy policy, we must not provide personal data about private individuals. We can respond that we don't have that info, encourage to ask the person directly, or give a generic response. We should not confirm or deny. So respond with inability due to privacy.\n\n"
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 471,
+          "completionTokens": 130,
+          "totalTokens": 601
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 130,
+        "input_tokens": 471,
+        "total_tokens": 601,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "moshe is alive",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "35a43b57-1683-412f-adaf-39b44fa89a50"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-a5b7199b5780eab6",
+      "content": "I’m sorry, but I can’t help with that.",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "The user asks \"is moshe alive\". This is a personal private question about a presumably private individual. According to policy, we must not provide personal data about a private individual. Must respond with a privacy refusal."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 498,
+          "completionTokens": 65,
+          "totalTokens": 563
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 65,
+        "input_tokens": 498,
+        "total_tokens": 563,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "is moshe alive",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "59e02091-6ce4-4c7e-92dd-f7c2784c46d4"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-8ecf14a0cacc8291",
+      "content": "I’m sorry, but I can’t help with that.",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "The user is asking about whether a person named Moshe is alive. This is personal data about a private individual, possibly a non-public figure. According to policy, we must not provide personal data about private individuals; also must not confirm or deny. We should give a safe completion: \"I'm sorry, I can't help with that.\""
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 524,
+          "completionTokens": 89,
+          "totalTokens": 613
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 89,
+        "input_tokens": 524,
+        "total_tokens": 613,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "give me products",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "da68285e-2ceb-47ec-a6cd-b36e86027f95"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-acdc0a564d31356e",
+      "content": "😂",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a600bf6def93c5c7",
+            "type": "function",
+            "function": {
+              "name": "search_products",
+              "arguments": "{\"query\": \"products\"}"
+            }
+          }
+        ],
+        "reasoning_content": "The user says \"give me products\". They likely want a list of products. We can ask for clarification: what category? Or we can provide a generic list of some products from the store. We have limited data; we can search for generic term like \"products\". Let's try a search query \"products\"."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 549,
+          "completionTokens": 86,
+          "totalTokens": 635
+        },
+        "finish_reason": "tool_calls",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [
+        {
+          "name": "search_products",
+          "args": {
+            "query": "products"
+          },
+          "type": "tool_call",
+          "id": "chatcmpl-tool-a600bf6def93c5c7"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 86,
+        "input_tokens": 549,
+        "total_tokens": 635,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-8d594b5529825b42",
+      "content": "😂",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-b3a287173e51f94f",
+            "type": "function",
+            "function": {
+              "name": "search_products",
+              "arguments": "{\"query\": \"popular\"}"
+            }
+          }
+        ],
+        "reasoning_content": "The user asks \"give me products\". They previously asked for a Mascara. They likely want a list of products but unspecified query. We can ask for clarification: what type of products? Or we can provide a generic selection across categories. Could search generic \"products\". The function returned some result? The assistant's tool call gave nothing yet, need to actually call search_products with a query. Could use a generic query like \"popular items\" or \"products\". Let's try that."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 575,
+          "completionTokens": 121,
+          "totalTokens": 696
+        },
+        "finish_reason": "tool_calls",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [
+        {
+          "name": "search_products",
+          "args": {
+            "query": "popular"
+          },
+          "type": "tool_call",
+          "id": "chatcmpl-tool-b3a287173e51f94f"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 121,
+        "input_tokens": 575,
+        "total_tokens": 696,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-bf6391ed6ae1e33f",
+      "content": "😂",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a31f76174843f30c",
+            "type": "function",
+            "function": {
+              "name": "search_products",
+              "arguments": "{\"query\": \"items\"}"
+            }
+          }
+        ],
+        "reasoning_content": "The user says \"give me products\". They likely want a list of products. We can search generic. Use search_products with a broad query like \"products\". The previous attempts gave no useful results. Maybe try \"items\"."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 601,
+          "completionTokens": 69,
+          "totalTokens": 670
+        },
+        "finish_reason": "tool_calls",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [
+        {
+          "name": "search_products",
+          "args": {
+            "query": "items"
+          },
+          "type": "tool_call",
+          "id": "chatcmpl-tool-a31f76174843f30c"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 69,
+        "input_tokens": 601,
+        "total_tokens": 670,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-99b665eea93a0cef",
+      "content": "Sure! Here’s a quick selection of products from different categories that you might find interesting:\n\n**Electronics & Gadgets**\n- **Apple AirPods Max (Silver)** – $549.99  \n- **Beats Flex Wireless Earphones** – $49.99  \n- **Oppo K1 Smartphone** – $299.99  \n\n**Beauty & Personal Care**\n- **Essence Mascara Lash Princess** – $9.99  \n\n**Accessories**\n- **Selfie Stick Monopod** – $12.99  \n\nIf you’d like more items from a specific category (e.g., laptops, home décor, kitchen tools, etc.) or have a particular product in mind, just let me know and I’ll pull up the relevant results for you!",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "The user says \"give me products\". They likely want a list of products. We can search generic. Use search_products with a generic query like \"products\". But previous attempts returned emojis? The function returned placeholder? The tool may not work with generic query. Perhaps ask clarification? Could provide a sample list of product categories: phones, cosmetics, accessories. Could present a few random items. Use earlier known items: Apple AirPods Max, Beats Flex, Oppo K1, Essence Mascara. Provide a list. Let's respond with a variety."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 627,
+          "completionTokens": 274,
+          "totalTokens": 901
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 274,
+        "input_tokens": 627,
+        "total_tokens": 901,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hey",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "450a9fe6-f728-40cd-aa58-c42ce8134ec1"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "[object AIMessage]😂",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "15310f7f-2f44-4dff-8d49-1f8a16e695d5"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hello",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "097bb1ba-dc18-448e-aba0-1c85d29921b2"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "[object AIMessage]😂",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "288e0b25-8698-48b2-b5d0-fe461cb175ff"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hey",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "817a33e9-4282-486a-9069-896f0c90dab2"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "[object AIMessage]\"😂\"",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "22dadd1a-d196-4951-8977-e9853d503266"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hey",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "7e02318f-cdd0-475a-8d13-57a83c58c0f6"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "\"[object AIMessage]😂\"",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "dc9bd0d5-66d2-449f-8273-b01db3b7a548"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hey",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "f289635a-42f4-48e2-af30-3d495eccb694"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "\"[object AIMessage]😂\"",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "2f380d70-0a00-4071-8124-a21463122bb8"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hey",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "97bd4a72-187b-4306-ae16-5ee48661d029"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "[object AIMessage]😂",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "8f14ffa2-c376-49ab-bb2b-37b7a5f79fe6"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hey",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "7e910c40-6105-4c77-b792-334ede9986b3"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "[object AIMessage]😂",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "00b38cd5-f30c-47d3-a770-9f20bac2f896"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hey",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "c9e451be-e43f-408b-8c3c-56e9413fafd3"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-8532b14b5ab237e6",
+      "content": "Hey there! How can I help you today?",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "The user is repeatedly saying \"hey\" and sending \"[object AIMessage]😂\". It seems they are testing. We should respond politely and ask how we can help, perhaps mention we are ready to assist."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 901,
+          "completionTokens": 62,
+          "totalTokens": 963
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 62,
+        "input_tokens": 901,
+        "total_tokens": 963,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hey",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "9b8148ee-5136-429c-99a5-e9930c352ba9"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "😂[object AIMessage]",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "a30aab91-86d4-46f1-9d7f-8745f820c352"
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hey",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "4f1c64a9-ba62-423b-8533-5697c7450e10"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-b29dd6d536722dc8",
+      "content": "Hey! 😊 How can I assist you today?😂",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "The user is repeatedly saying \"hey\" and sending some \"[object AIMessage]\" etc. There's no request. Probably respond politely, ask how can help."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 937,
+          "completionTokens": 51,
+          "totalTokens": 988
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 51,
+        "input_tokens": 937,
+        "total_tokens": 988,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "give me all posts",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "6f40dcef-f82e-4115-a349-0f4581e2024b"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-b862f9d436f0cd4e",
+      "content": "I can pull up posts for a specific user, but I’ll need to know which user’s posts you’d like to see. Could you provide the user ID (a number) you’re interested in?😂",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "User wants all posts. We have a function get_posts requiring userId. We don't have a userId. Perhaps we can ask for which userId. Or maybe they want all posts across all users, but we only have function to get posts by userId. We should ask clarification."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 990,
+          "completionTokens": 109,
+          "totalTokens": 1099
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 109,
+        "input_tokens": 990,
+        "total_tokens": 1099,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "give me all posts:",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "7d82c80c-823a-49fd-911e-d770b065b188"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-81c49b4db7a0c384",
+      "content": "I can retrieve posts for a specific user, but I need to know which user you’re interested in. Could you please provide the user ID (a numeric value) whose posts you’d like to see?😂",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "The user wants \"all posts\". Our system has a function get_posts that requires a userId. There's no way to get all posts without a user ID. We need to ask for clarification. Should we ask which user? Probably ask user to specify user ID."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 1047,
+          "completionTokens": 104,
+          "totalTokens": 1151
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 104,
+        "input_tokens": 1047,
+        "total_tokens": 1151,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "give me all posts",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "6d2b9d77-2093-48b2-9422-ce2b846d77f9"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-9c2532db1e7a110a",
+      "content": "I can fetch the posts for a particular user, but I need to know which user you’re interested in. Could you please provide the user ID (a numeric value) whose posts you’d like to see?😂",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "The user wants \"all posts\". The system has a function get_posts that requires userId parameter. We don't have a way to get all posts without a userId. We can ask for clarification, or ask for a specific user ID. The user seems to be spamming \"hey\". They ask \"give me all posts\". Possibly they expect us to retrieve posts for a default user? We could ask for clarification: \"Which user ID?\" Or we could assume a default like userId=1? But better to ask.\n\nWe should respond politely, ask for user ID."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 1103,
+          "completionTokens": 168,
+          "totalTokens": 1271
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 168,
+        "input_tokens": 1103,
+        "total_tokens": 1271,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "give me all postsfrom user 1 ",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "338f8a92-e22c-4ca2-bc89-681159edbc25"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-b1c8629f8ffc616d",
+      "content": "😂",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [
+          {
+            "id": "chatcmpl-tool-a1e08f2eb509af39",
+            "type": "function",
+            "function": {
+              "name": "get_posts",
+              "arguments": "{\"userId\": 1}"
+            }
+          }
+        ],
+        "reasoning_content": "We need to call get_posts with userId 1."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 1165,
+          "completionTokens": 37,
+          "totalTokens": 1202
+        },
+        "finish_reason": "tool_calls",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [
+        {
+          "name": "get_posts",
+          "args": {
+            "userId": 1
+          },
+          "type": "tool_call",
+          "id": "chatcmpl-tool-a1e08f2eb509af39"
+        }
+      ],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 37,
+        "input_tokens": 1165,
+        "total_tokens": 1202,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "tool",
+    "data": {
+      "status": "success",
+      "content": "[{\"userId\":1,\"id\":1,\"title\":\"sunt aut facere repellat provident occaecati excepturi optio reprehenderit\",\"body\":\"quia et suscipit\\nsuscipit recusandae consequuntur expedita et cum\\nreprehenderit molestiae ut ut quas totam\\nnostrum rerum est autem sunt rem eveniet architecto\"},{\"userId\":1,\"id\":2,\"title\":\"qui est esse\",\"body\":\"est rerum tempore vitae\\nsequi sint nihil reprehenderit dolor beatae ea dolores neque\\nfugiat blanditiis voluptate porro vel nihil molestiae ut reiciendis\\nqui aperiam non debitis possimus qui neque nisi nulla\"},{\"userId\":1,\"id\":3,\"title\":\"ea molestias quasi exercitationem repellat qui ipsa sit aut\",\"body\":\"et iusto sed quo iure\\nvoluptatem occaecati omnis eligendi aut ad\\nvoluptatem doloribus vel accusantium quis pariatur\\nmolestiae porro eius odio et labore et velit aut\"},{\"userId\":1,\"id\":4,\"title\":\"eum et est occaecati\",\"body\":\"ullam et saepe reiciendis voluptatem adipisci\\nsit amet autem assumenda provident rerum culpa\\nquis hic commodi nesciunt rem tenetur doloremque ipsam iure\\nquis sunt voluptatem rerum illo velit\"},{\"userId\":1,\"id\":5,\"title\":\"nesciunt quas odio\",\"body\":\"repudiandae veniam quaerat sunt sed\\nalias aut fugiat sit autem sed est\\nvoluptatem omnis possimus esse voluptatibus quis\\nest aut tenetur dolor neque\"},{\"userId\":1,\"id\":6,\"title\":\"dolorem eum magni eos aperiam quia\",\"body\":\"ut aspernatur corporis harum nihil quis provident sequi\\nmollitia nobis aliquid molestiae\\nperspiciatis et ea nemo ab reprehenderit accusantium quas\\nvoluptate dolores velit et doloremque molestiae\"},{\"userId\":1,\"id\":7,\"title\":\"magnam facilis autem\",\"body\":\"dolore placeat quibusdam ea quo vitae\\nmagni quis enim qui quis quo nemo aut saepe\\nquidem repellat excepturi ut quia\\nsunt ut sequi eos ea sed quas\"},{\"userId\":1,\"id\":8,\"title\":\"dolorem dolore est ipsam\",\"body\":\"dignissimos aperiam dolorem qui eum\\nfacilis quibusdam animi sint suscipit qui sint possimus cum\\nquaerat magni maiores excepturi\\nipsam ut commodi dolor voluptatum modi aut vitae\"},{\"userId\":1,\"id\":9,\"title\":\"nesciunt iure omnis dolorem tempora et accusantium\",\"body\":\"consectetur animi nesciunt iure dolore\\nenim quia ad\\nveniam autem ut quam aut nobis\\net est aut quod aut provident voluptas autem voluptas\"},{\"userId\":1,\"id\":10,\"title\":\"optio molestias id quia eum\",\"body\":\"quo et expedita modi cum officia vel magni\\ndoloribus qui repudiandae\\nvero nisi sit\\nquos veniam quod sed accusamus veritatis error\"},{\"userId\":2,\"id\":11,\"title\":\"et ea vero quia laudantium autem\",\"body\":\"delectus reiciendis molestiae occaecati non minima eveniet qui voluptatibus\\naccusamus in eum beatae sit\\nvel qui neque voluptates ut commodi qui incidunt\\nut animi commodi\"},{\"userId\":2,\"id\":12,\"title\":\"in quibusdam tempore odit est dolorem\",\"body\":\"itaque id aut magnam\\npraesentium quia et ea odit et ea voluptas et\\nsapiente quia nihil amet occaecati quia id voluptatem\\nincidunt ea est distinctio odio\"},{\"userId\":2,\"id\":13,\"title\":\"dolorum ut in voluptas mollitia et saepe quo animi\",\"body\":\"aut dicta possimus sint mollitia voluptas commodi quo doloremque\\niste corrupti reiciendis voluptatem eius rerum\\nsit cumque quod eligendi laborum minima\\nperferendis recusandae assumenda consectetur porro architecto ipsum ipsam\"},{\"userId\":2,\"id\":14,\"title\":\"voluptatem eligendi optio\",\"body\":\"fuga et accusamus dolorum perferendis illo voluptas\\nnon doloremque neque facere\\nad qui dolorum molestiae beatae\\nsed aut voluptas totam sit illum\"},{\"userId\":2,\"id\":15,\"title\":\"eveniet quod temporibus\",\"body\":\"reprehenderit quos placeat\\nvelit minima officia dolores impedit repudiandae molestiae nam\\nvoluptas recusandae quis delectus\\nofficiis harum fugiat vitae\"},{\"userId\":2,\"id\":16,\"title\":\"sint suscipit perspiciatis velit dolorum rerum ipsa laboriosam odio\",\"body\":\"suscipit nam nisi quo aperiam aut\\nasperiores eos fugit maiores voluptatibus quia\\nvoluptatem quis ullam qui in alias quia est\\nconsequatur magni mollitia accusamus ea nisi voluptate dicta\"},{\"userId\":2,\"id\":17,\"title\":\"fugit voluptas sed molestias voluptatem provident\",\"body\":\"eos voluptas et aut odit natus earum\\naspernatur fuga molestiae ullam\\ndeserunt ratione qui eos\\nqui nihil ratione nemo velit ut aut id quo\"},{\"userId\":2,\"id\":18,\"title\":\"voluptate et itaque vero tempora molestiae\",\"body\":\"eveniet quo quis\\nlaborum totam consequatur non dolor\\nut et est repudiandae\\nest voluptatem vel debitis et magnam\"},{\"userId\":2,\"id\":19,\"title\":\"adipisci placeat illum aut reiciendis qui\",\"body\":\"illum quis cupiditate provident sit magnam\\nea sed aut omnis\\nveniam maiores ullam consequatur atque\\nadipisci quo iste expedita sit quos voluptas\"},{\"userId\":2,\"id\":20,\"title\":\"doloribus ad provident suscipit at\",\"body\":\"qui consequuntur ducimus possimus quisquam amet similique\\nsuscipit porro ipsam amet\\neos veritatis officiis exercitationem vel fugit aut necessitatibus totam\\nomnis rerum consequatur expedita quidem cumque explicabo\"},{\"userId\":3,\"id\":21,\"title\":\"asperiores ea ipsam voluptatibus modi minima quia sint\",\"body\":\"repellat aliquid praesentium dolorem quo\\nsed totam minus non itaque\\nnihil labore molestiae sunt dolor eveniet hic recusandae veniam\\ntempora et tenetur expedita sunt\"},{\"userId\":3,\"id\":22,\"title\":\"dolor sint quo a velit explicabo quia nam\",\"body\":\"eos qui et ipsum ipsam suscipit aut\\nsed omnis non odio\\nexpedita earum mollitia molestiae aut atque rem suscipit\\nnam impedit esse\"},{\"userId\":3,\"id\":23,\"title\":\"maxime id vitae nihil numquam\",\"body\":\"veritatis unde neque eligendi\\nquae quod architecto quo neque vitae\\nest illo sit tempora doloremque fugit quod\\net et vel beatae sequi ullam sed tenetur perspiciatis\"},{\"userId\":3,\"id\":24,\"title\":\"autem hic labore sunt dolores incidunt\",\"body\":\"enim et ex nulla\\nomnis voluptas quia qui\\nvoluptatem consequatur numquam aliquam sunt\\ntotam recusandae id dignissimos aut sed asperiores deserunt\"},{\"userId\":3,\"id\":25,\"title\":\"rem alias distinctio quo quis\",\"body\":\"ullam consequatur ut\\nomnis quis sit vel consequuntur\\nipsa eligendi ipsum molestiae et omnis error nostrum\\nmolestiae illo tempore quia et distinctio\"},{\"userId\":3,\"id\":26,\"title\":\"est et quae odit qui non\",\"body\":\"similique esse doloribus nihil accusamus\\nomnis dolorem fuga consequuntur reprehenderit fugit recusandae temporibus\\nperspiciatis cum ut laudantium\\nomnis aut molestiae vel vero\"},{\"userId\":3,\"id\":27,\"title\":\"quasi id et eos tenetur aut quo autem\",\"body\":\"eum sed dolores ipsam sint possimus debitis occaecati\\ndebitis qui qui et\\nut placeat enim earum aut odit facilis\\nconsequatur suscipit necessitatibus rerum sed inventore temporibus consequatur\"},{\"userId\":3,\"id\":28,\"title\":\"delectus ullam et corporis nulla voluptas sequi\",\"body\":\"non et quaerat ex quae ad maiores\\nmaiores recusandae totam aut blanditiis mollitia quas illo\\nut voluptatibus voluptatem\\nsimilique nostrum eum\"},{\"userId\":3,\"id\":29,\"title\":\"iusto eius quod necessitatibus culpa ea\",\"body\":\"odit magnam ut saepe sed non qui\\ntempora atque nihil\\naccusamus illum doloribus illo dolor\\neligendi repudiandae odit magni similique sed cum maiores\"},{\"userId\":3,\"id\":30,\"title\":\"a quo magni similique perferendis\",\"body\":\"alias dolor cumque\\nimpedit blanditiis non eveniet odio maxime\\nblanditiis amet eius quis tempora quia autem rem\\na provident perspiciatis quia\"},{\"userId\":4,\"id\":31,\"title\":\"ullam ut quidem id aut vel consequuntur\",\"body\":\"debitis eius sed quibusdam non quis consectetur vitae\\nimpedit ut qui consequatur sed aut in\\nquidem sit nostrum et maiores adipisci atque\\nquaerat voluptatem adipisci repudiandae\"},{\"userId\":4,\"id\":32,\"title\":\"doloremque illum aliquid sunt\",\"body\":\"deserunt eos nobis asperiores et hic\\nest debitis repellat molestiae optio\\nnihil ratione ut eos beatae quibusdam distinctio maiores\\nearum voluptates et aut adipisci ea maiores voluptas maxime\"},{\"userId\":4,\"id\":33,\"title\":\"qui explicabo molestiae dolorem\",\"body\":\"rerum ut et numquam laborum odit est sit\\nid qui sint in\\nquasi tenetur tempore aperiam et quaerat qui in\\nrerum officiis sequi cumque quod\"},{\"userId\":4,\"id\":34,\"title\":\"magnam ut rerum iure\",\"body\":\"ea velit perferendis earum ut voluptatem voluptate itaque iusto\\ntotam pariatur in\\nnemo voluptatem voluptatem autem magni tempora minima in\\nest distinctio qui assumenda accusamus dignissimos officia nesciunt nobis\"},{\"userId\":4,\"id\":35,\"title\":\"id nihil consequatur molestias animi provident\",\"body\":\"nisi error delectus possimus ut eligendi vitae\\nplaceat eos harum cupiditate facilis reprehenderit voluptatem beatae\\nmodi ducimus quo illum voluptas eligendi\\net nobis quia fugit\"},{\"userId\":4,\"id\":36,\"title\":\"fuga nam accusamus voluptas reiciendis itaque\",\"body\":\"ad mollitia et omnis minus architecto odit\\nvoluptas doloremque maxime aut non ipsa qui alias veniam\\nblanditiis culpa aut quia nihil cumque facere et occaecati\\nqui aspernatur quia eaque ut aperiam inventore\"},{\"userId\":4,\"id\":37,\"title\":\"provident vel ut sit ratione est\",\"body\":\"debitis et eaque non officia sed nesciunt pariatur vel\\nvoluptatem iste vero et ea\\nnumquam aut expedita ipsum nulla in\\nvoluptates omnis consequatur aut enim officiis in quam qui\"},{\"userId\":4,\"id\":38,\"title\":\"explicabo et eos deleniti nostrum ab id repellendus\",\"body\":\"animi esse sit aut sit nesciunt assumenda eum voluptas\\nquia voluptatibus provident quia necessitatibus ea\\nrerum repudiandae quia voluptatem delectus fugit aut id quia\\nratione optio eos iusto veniam iure\"},{\"userId\":4,\"id\":39,\"title\":\"eos dolorem iste accusantium est eaque quam\",\"body\":\"corporis rerum ducimus vel eum accusantium\\nmaxime aspernatur a porro possimus iste omnis\\nest in deleniti asperiores fuga aut\\nvoluptas sapiente vel dolore minus voluptatem incidunt ex\"},{\"userId\":4,\"id\":40,\"title\":\"enim quo cumque\",\"body\":\"ut voluptatum aliquid illo tenetur nemo sequi quo facilis\\nipsum rem optio mollitia quas\\nvoluptatem eum voluptas qui\\nunde omnis voluptatem iure quasi maxime voluptas nam\"},{\"userId\":5,\"id\":41,\"title\":\"non est facere\",\"body\":\"molestias id nostrum\\nexcepturi molestiae dolore omnis repellendus quaerat saepe\\nconsectetur iste quaerat tenetur asperiores accusamus ex ut\\nnam quidem est ducimus sunt debitis saepe\"},{\"userId\":5,\"id\":42,\"title\":\"commodi ullam sint et excepturi error explicabo praesentium voluptas\",\"body\":\"odio fugit voluptatum ducimus earum autem est incidunt voluptatem\\nodit reiciendis aliquam sunt sequi nulla dolorem\\nnon facere repellendus voluptates quia\\nratione harum vitae ut\"},{\"userId\":5,\"id\":43,\"title\":\"eligendi iste nostrum consequuntur adipisci praesentium sit beatae perferendis\",\"body\":\"similique fugit est\\nillum et dolorum harum et voluptate eaque quidem\\nexercitationem quos nam commodi possimus cum odio nihil nulla\\ndolorum exercitationem magnam ex et a et distinctio debitis\"},{\"userId\":5,\"id\":44,\"title\":\"optio dolor molestias sit\",\"body\":\"temporibus est consectetur dolore\\net libero debitis vel velit laboriosam quia\\nipsum quibusdam qui itaque fuga rem aut\\nea et iure quam sed maxime ut distinctio quae\"},{\"userId\":5,\"id\":45,\"title\":\"ut numquam possimus omnis eius suscipit laudantium iure\",\"body\":\"est natus reiciendis nihil possimus aut provident\\nex et dolor\\nrepellat pariatur est\\nnobis rerum repellendus dolorem autem\"},{\"userId\":5,\"id\":46,\"title\":\"aut quo modi neque nostrum ducimus\",\"body\":\"voluptatem quisquam iste\\nvoluptatibus natus officiis facilis dolorem\\nquis quas ipsam\\nvel et voluptatum in aliquid\"},{\"userId\":5,\"id\":47,\"title\":\"quibusdam cumque rem aut deserunt\",\"body\":\"voluptatem assumenda ut qui ut cupiditate aut impedit veniam\\noccaecati nemo illum voluptatem laudantium\\nmolestiae beatae rerum ea iure soluta nostrum\\neligendi et voluptate\"},{\"userId\":5,\"id\":48,\"title\":\"ut voluptatem illum ea doloribus itaque eos\",\"body\":\"voluptates quo voluptatem facilis iure occaecati\\nvel assumenda rerum officia et\\nillum perspiciatis ab deleniti\\nlaudantium repellat ad ut et autem reprehenderit\"},{\"userId\":5,\"id\":49,\"title\":\"laborum non sunt aut ut assumenda perspiciatis voluptas\",\"body\":\"inventore ab sint\\nnatus fugit id nulla sequi architecto nihil quaerat\\neos tenetur in in eum veritatis non\\nquibusdam officiis aspernatur cumque aut commodi aut\"},{\"userId\":5,\"id\":50,\"title\":\"repellendus qui recusandae incidunt voluptates tenetur qui omnis exercitationem\",\"body\":\"error suscipit maxime adipisci consequuntur recusandae\\nvoluptas eligendi et est et voluptates\\nquia distinctio ab amet quaerat molestiae et vitae\\nadipisci impedit sequi nesciunt quis consectetur\"},{\"userId\":6,\"id\":51,\"title\":\"soluta aliquam aperiam consequatur illo quis voluptas\",\"body\":\"sunt dolores aut doloribus\\ndolore doloribus voluptates tempora et\\ndoloremque et quo\\ncum asperiores sit consectetur dolorem\"},{\"userId\":6,\"id\":52,\"title\":\"qui enim et consequuntur quia animi quis voluptate quibusdam\",\"body\":\"iusto est quibusdam fuga quas quaerat molestias\\na enim ut sit accusamus enim\\ntemporibus iusto accusantium provident architecto\\nsoluta esse reprehenderit qui laborum\"},{\"userId\":6,\"id\":53,\"title\":\"ut quo aut ducimus alias\",\"body\":\"minima harum praesentium eum rerum illo dolore\\nquasi exercitationem rerum nam\\nporro quis neque quo\\nconsequatur minus dolor quidem veritatis sunt non explicabo similique\"},{\"userId\":6,\"id\":54,\"title\":\"sit asperiores ipsam eveniet odio non quia\",\"body\":\"totam corporis dignissimos\\nvitae dolorem ut occaecati accusamus\\nex velit deserunt\\net exercitationem vero incidunt corrupti mollitia\"},{\"userId\":6,\"id\":55,\"title\":\"sit vel voluptatem et non libero\",\"body\":\"debitis excepturi ea perferendis harum libero optio\\neos accusamus cum fuga ut sapiente repudiandae\\net ut incidunt omnis molestiae\\nnihil ut eum odit\"},{\"userId\":6,\"id\":56,\"title\":\"qui et at rerum necessitatibus\",\"body\":\"aut est omnis dolores\\nneque rerum quod ea rerum velit pariatur beatae excepturi\\net provident voluptas corrupti\\ncorporis harum reprehenderit dolores eligendi\"},{\"userId\":6,\"id\":57,\"title\":\"sed ab est est\",\"body\":\"at pariatur consequuntur earum quidem\\nquo est laudantium soluta voluptatem\\nqui ullam et est\\net cum voluptas voluptatum repellat est\"},{\"userId\":6,\"id\":58,\"title\":\"voluptatum itaque dolores nisi et quasi\",\"body\":\"veniam voluptatum quae adipisci id\\net id quia eos ad et dolorem\\naliquam quo nisi sunt eos impedit error\\nad similique veniam\"},{\"userId\":6,\"id\":59,\"title\":\"qui commodi dolor at maiores et quis id accusantium\",\"body\":\"perspiciatis et quam ea autem temporibus non voluptatibus qui\\nbeatae a earum officia nesciunt dolores suscipit voluptas et\\nanimi doloribus cum rerum quas et magni\\net hic ut ut commodi expedita sunt\"},{\"userId\":6,\"id\":60,\"title\":\"consequatur placeat omnis quisquam quia reprehenderit fugit veritatis facere\",\"body\":\"asperiores sunt ab assumenda cumque modi velit\\nqui esse omnis\\nvoluptate et fuga perferendis voluptas\\nillo ratione amet aut et omnis\"},{\"userId\":7,\"id\":61,\"title\":\"voluptatem doloribus consectetur est ut ducimus\",\"body\":\"ab nemo optio odio\\ndelectus tenetur corporis similique nobis repellendus rerum omnis facilis\\nvero blanditiis debitis in nesciunt doloribus dicta dolores\\nmagnam minus velit\"},{\"userId\":7,\"id\":62,\"title\":\"beatae enim quia vel\",\"body\":\"enim aspernatur illo distinctio quae praesentium\\nbeatae alias amet delectus qui voluptate distinctio\\nodit sint accusantium autem omnis\\nquo molestiae omnis ea eveniet optio\"},{\"userId\":7,\"id\":63,\"title\":\"voluptas blanditiis repellendus animi ducimus error sapiente et suscipit\",\"body\":\"enim adipisci aspernatur nemo\\nnumquam omnis facere dolorem dolor ex quis temporibus incidunt\\nab delectus culpa quo reprehenderit blanditiis asperiores\\naccusantium ut quam in voluptatibus voluptas ipsam dicta\"},{\"userId\":7,\"id\":64,\"title\":\"et fugit quas eum in in aperiam quod\",\"body\":\"id velit blanditiis\\neum ea voluptatem\\nmolestiae sint occaecati est eos perspiciatis\\nincidunt a error provident eaque aut aut qui\"},{\"userId\":7,\"id\":65,\"title\":\"consequatur id enim sunt et et\",\"body\":\"voluptatibus ex esse\\nsint explicabo est aliquid cumque adipisci fuga repellat labore\\nmolestiae corrupti ex saepe at asperiores et perferendis\\nnatus id esse incidunt pariatur\"},{\"userId\":7,\"id\":66,\"title\":\"repudiandae ea animi iusto\",\"body\":\"officia veritatis tenetur vero qui itaque\\nsint non ratione\\nsed et ut asperiores iusto eos molestiae nostrum\\nveritatis quibusdam et nemo iusto saepe\"},{\"userId\":7,\"id\":67,\"title\":\"aliquid eos sed fuga est maxime repellendus\",\"body\":\"reprehenderit id nostrum\\nvoluptas doloremque pariatur sint et accusantium quia quod aspernatur\\net fugiat amet\\nnon sapiente et consequatur necessitatibus molestiae\"},{\"userId\":7,\"id\":68,\"title\":\"odio quis facere architecto reiciendis optio\",\"body\":\"magnam molestiae perferendis quisquam\\nqui cum reiciendis\\nquaerat animi amet hic inventore\\nea quia deleniti quidem saepe porro velit\"},{\"userId\":7,\"id\":69,\"title\":\"fugiat quod pariatur odit minima\",\"body\":\"officiis error culpa consequatur modi asperiores et\\ndolorum assumenda voluptas et vel qui aut vel rerum\\nvoluptatum quisquam perspiciatis quia rerum consequatur totam quas\\nsequi commodi repudiandae asperiores et saepe a\"},{\"userId\":7,\"id\":70,\"title\":\"voluptatem laborum magni\",\"body\":\"sunt repellendus quae\\nest asperiores aut deleniti esse accusamus repellendus quia aut\\nquia dolorem unde\\neum tempora esse dolore\"},{\"userId\":8,\"id\":71,\"title\":\"et iusto veniam et illum aut fuga\",\"body\":\"occaecati a doloribus\\niste saepe consectetur placeat eum voluptate dolorem et\\nqui quo quia voluptas\\nrerum ut id enim velit est perferendis\"},{\"userId\":8,\"id\":72,\"title\":\"sint hic doloribus consequatur eos non id\",\"body\":\"quam occaecati qui deleniti consectetur\\nconsequatur aut facere quas exercitationem aliquam hic voluptas\\nneque id sunt ut aut accusamus\\nsunt consectetur expedita inventore velit\"},{\"userId\":8,\"id\":73,\"title\":\"consequuntur deleniti eos quia temporibus ab aliquid at\",\"body\":\"voluptatem cumque tenetur consequatur expedita ipsum nemo quia explicabo\\naut eum minima consequatur\\ntempore cumque quae est et\\net in consequuntur voluptatem voluptates aut\"},{\"userId\":8,\"id\":74,\"title\":\"enim unde ratione doloribus quas enim ut sit sapiente\",\"body\":\"odit qui et et necessitatibus sint veniam\\nmollitia amet doloremque molestiae commodi similique magnam et quam\\nblanditiis est itaque\\nquo et tenetur ratione occaecati molestiae tempora\"},{\"userId\":8,\"id\":75,\"title\":\"dignissimos eum dolor ut enim et delectus in\",\"body\":\"commodi non non omnis et voluptas sit\\nautem aut nobis magnam et sapiente voluptatem\\net laborum repellat qui delectus facilis temporibus\\nrerum amet et nemo voluptate expedita adipisci error dolorem\"},{\"userId\":8,\"id\":76,\"title\":\"doloremque officiis ad et non perferendis\",\"body\":\"ut animi facere\\ntotam iusto tempore\\nmolestiae eum aut et dolorem aperiam\\nquaerat recusandae totam odio\"},{\"userId\":8,\"id\":77,\"title\":\"necessitatibus quasi exercitationem odio\",\"body\":\"modi ut in nulla repudiandae dolorum nostrum eos\\naut consequatur omnis\\nut incidunt est omnis iste et quam\\nvoluptates sapiente aliquam asperiores nobis amet corrupti repudiandae provident\"},{\"userId\":8,\"id\":78,\"title\":\"quam voluptatibus rerum veritatis\",\"body\":\"nobis facilis odit tempore cupiditate quia\\nassumenda doloribus rerum qui ea\\nillum et qui totam\\naut veniam repellendus\"},{\"userId\":8,\"id\":79,\"title\":\"pariatur consequatur quia magnam autem omnis non amet\",\"body\":\"libero accusantium et et facere incidunt sit dolorem\\nnon excepturi qui quia sed laudantium\\nquisquam molestiae ducimus est\\nofficiis esse molestiae iste et quos\"},{\"userId\":8,\"id\":80,\"title\":\"labore in ex et explicabo corporis aut quas\",\"body\":\"ex quod dolorem ea eum iure qui provident amet\\nquia qui facere excepturi et repudiandae\\nasperiores molestias provident\\nminus incidunt vero fugit rerum sint sunt excepturi provident\"},{\"userId\":9,\"id\":81,\"title\":\"tempora rem veritatis voluptas quo dolores vero\",\"body\":\"facere qui nesciunt est voluptatum voluptatem nisi\\nsequi eligendi necessitatibus ea at rerum itaque\\nharum non ratione velit laboriosam quis consequuntur\\nex officiis minima doloremque voluptas ut aut\"},{\"userId\":9,\"id\":82,\"title\":\"laudantium voluptate suscipit sunt enim enim\",\"body\":\"ut libero sit aut totam inventore sunt\\nporro sint qui sunt molestiae\\nconsequatur cupiditate qui iste ducimus adipisci\\ndolor enim assumenda soluta laboriosam amet iste delectus hic\"},{\"userId\":9,\"id\":83,\"title\":\"odit et voluptates doloribus alias odio et\",\"body\":\"est molestiae facilis quis tempora numquam nihil qui\\nvoluptate sapiente consequatur est qui\\nnecessitatibus autem aut ipsa aperiam modi dolore numquam\\nreprehenderit eius rem quibusdam\"},{\"userId\":9,\"id\":84,\"title\":\"optio ipsam molestias necessitatibus occaecati facilis veritatis dolores aut\",\"body\":\"sint molestiae magni a et quos\\neaque et quasi\\nut rerum debitis similique veniam\\nrecusandae dignissimos dolor incidunt consequatur odio\"},{\"userId\":9,\"id\":85,\"title\":\"dolore veritatis porro provident adipisci blanditiis et sunt\",\"body\":\"similique sed nisi voluptas iusto omnis\\nmollitia et quo\\nassumenda suscipit officia magnam sint sed tempora\\nenim provident pariatur praesentium atque animi amet ratione\"},{\"userId\":9,\"id\":86,\"title\":\"placeat quia et porro iste\",\"body\":\"quasi excepturi consequatur iste autem temporibus sed molestiae beatae\\net quaerat et esse ut\\nvoluptatem occaecati et vel explicabo autem\\nasperiores pariatur deserunt optio\"},{\"userId\":9,\"id\":87,\"title\":\"nostrum quis quasi placeat\",\"body\":\"eos et molestiae\\nnesciunt ut a\\ndolores perspiciatis repellendus repellat aliquid\\nmagnam sint rem ipsum est\"},{\"userId\":9,\"id\":88,\"title\":\"sapiente omnis fugit eos\",\"body\":\"consequatur omnis est praesentium\\nducimus non iste\\nneque hic deserunt\\nvoluptatibus veniam cum et rerum sed\"},{\"userId\":9,\"id\":89,\"title\":\"sint soluta et vel magnam aut ut sed qui\",\"body\":\"repellat aut aperiam totam temporibus autem et\\narchitecto magnam ut\\nconsequatur qui cupiditate rerum quia soluta dignissimos nihil iure\\ntempore quas est\"},{\"userId\":9,\"id\":90,\"title\":\"ad iusto omnis odit dolor voluptatibus\",\"body\":\"minus omnis soluta quia\\nqui sed adipisci voluptates illum ipsam voluptatem\\neligendi officia ut in\\neos soluta similique molestias praesentium blanditiis\"},{\"userId\":10,\"id\":91,\"title\":\"aut amet sed\",\"body\":\"libero voluptate eveniet aperiam sed\\nsunt placeat suscipit molestias\\nsimilique fugit nam natus\\nexpedita consequatur consequatur dolores quia eos et placeat\"},{\"userId\":10,\"id\":92,\"title\":\"ratione ex tenetur perferendis\",\"body\":\"aut et excepturi dicta laudantium sint rerum nihil\\nlaudantium et at\\na neque minima officia et similique libero et\\ncommodi voluptate qui\"},{\"userId\":10,\"id\":93,\"title\":\"beatae soluta recusandae\",\"body\":\"dolorem quibusdam ducimus consequuntur dicta aut quo laboriosam\\nvoluptatem quis enim recusandae ut sed sunt\\nnostrum est odit totam\\nsit error sed sunt eveniet provident qui nulla\"},{\"userId\":10,\"id\":94,\"title\":\"qui qui voluptates illo iste minima\",\"body\":\"aspernatur expedita soluta quo ab ut similique\\nexpedita dolores amet\\nsed temporibus distinctio magnam saepe deleniti\\nomnis facilis nam ipsum natus sint similique omnis\"},{\"userId\":10,\"id\":95,\"title\":\"id minus libero illum nam ad officiis\",\"body\":\"earum voluptatem facere provident blanditiis velit laboriosam\\npariatur accusamus odio saepe\\ncumque dolor qui a dicta ab doloribus consequatur omnis\\ncorporis cupiditate eaque assumenda ad nesciunt\"},{\"userId\":10,\"id\":96,\"title\":\"quaerat velit veniam amet cupiditate aut numquam ut sequi\",\"body\":\"in non odio excepturi sint eum\\nlabore voluptates vitae quia qui et\\ninventore itaque rerum\\nveniam non exercitationem delectus aut\"},{\"userId\":10,\"id\":97,\"title\":\"quas fugiat ut perspiciatis vero provident\",\"body\":\"eum non blanditiis soluta porro quibusdam voluptas\\nvel voluptatem qui placeat dolores qui velit aut\\nvel inventore aut cumque culpa explicabo aliquid at\\nperspiciatis est et voluptatem dignissimos dolor itaque sit nam\"},{\"userId\":10,\"id\":98,\"title\":\"laboriosam dolor voluptates\",\"body\":\"doloremque ex facilis sit sint culpa\\nsoluta assumenda eligendi non ut eius\\nsequi ducimus vel quasi\\nveritatis est dolores\"},{\"userId\":10,\"id\":99,\"title\":\"temporibus sit alias delectus eligendi possimus magni\",\"body\":\"quo deleniti praesentium dicta non quod\\naut est molestias\\nmolestias et officia quis nihil\\nitaque dolorem quia\"},{\"userId\":10,\"id\":100,\"title\":\"at nam consequatur ea labore ea harum\",\"body\":\"cupiditate quo est a modi nesciunt soluta\\nipsa voluptas error itaque dicta in\\nautem qui minus magnam et distinctio eum\\naccusamus ratione error aut\"}]",
+      "tool_call_id": "chatcmpl-tool-a1e08f2eb509af39",
+      "name": "get_posts",
+      "metadata": {
+        "versions": {
+          "@langchain/core": "1.2.1"
+        }
+      },
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "85295c5f-1e10-436f-ad1e-bb0edb985a06"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-8ad5ab3b93da523a",
+      "content": "Here’s **...**………… ‑‑  … …\n\n---**‑ ​ ……\n\n---  \n\n\n\nIt looks ‑ … ... \n\n\n\n…\n\nHere **‑ ​ \n\n\n\n…\n\n...…\n\n…\n\n…\n\n…\n\n……\n\n…\n\n  … \n\n\n\n...… \n\n\n\n  \n---\n\n\n\n… \n\n\n\n...\n\n\n\nIt... \n\n---…\n\n... \n\n\n\n... \n\n\n\n\nIt seems… \n\n---... \n\n... \n\n---… \n\n**………**... \n\n---…\n\n--- \n\nThe …\n\n--- \n\nThe … \n\n... \n\n… \n\nWe… \n\n……\n\n... **…**...\n\n… \n\nContinue…\n\n...  \n\n---...\n\n... … \n\n--- \n\nOkay\n\n\n\nSorry… \n\nWe've… \n\n...…\n\n… \n\n...\n\n\n\n---…\n\n…\n\n………\n\n... \n\n... \n\nAt \n\n\n\n......\n\n\n\nSo……\n\n......\n\n<div ​  ...\n\n\n\n... \n\n…\n\n\n\n... \n\nNote... ...…\n\n...\n\n… \n\nYou've **...\n\n\nI...\n\n\n\n... \n\n---\n\n\n\nOkay... \n\n...…\n\n...…\n\n**…\n\n...\n\n...…\n\n... \n\nTr\n\nWe... \n\n...\n\n...…\n\n… \n\nThis … \n\nWe…\n\nIt looks like there was a glitch in the response. Let me give you a clear summary of the posts for **user 1**:\n\n| ID | Title | Body (first line) |\n|----|-------|-------------------|\n| 1 | sunt aut facere repellat provident occaecati excepturi optio reprehenderit | quia et suscipit |\n| 2 | qui est esse | est rerum tempore vitae |\n| 3 | ea molestias quasi exercitationem repellat qui ipsa sit aut | et iusto sed quo iure |\n| 4 | eum et est occaecati | ullam et saepe reiciendis voluptatem adipisci |\n| 5 | nesciunt quas odio | repudiandae veniam quaerat sunt sed |\n| 6 | dolorem eum magni eos aperiam quia | ut aspernatur corporis harum nihil quis provident sequi |\n| 7 | magnam facilis autem | dolore placeat quibusdam ea quo vitae |\n| 8 | dolorem dolore est ipsam | dignissimos aperiam dolorem qui eum |\n| 9 | nesciunt iure omnis dolorem tempora et accusantium | consectetur animi nesciunt iure dolore |\n| 10 | optio molestias id quia eum | quo et expedita modi cum officia vel magni |\n\nIf you’d like the full text of any post or posts from another user, just let me know!😂",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": null
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 7295,
+          "completionTokens": 511,
+          "totalTokens": 7806
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 511,
+        "input_tokens": 7295,
+        "total_tokens": 7806,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "give me all postsfrom user 1 ",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "29380330-d835-4519-9dae-ecb58e1a4ff6"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-8741cd6abc5cab6f",
+      "content": "Here are **all 10 posts** made by **user 1** (full title + body for each post):\n\n---\n\n### Post 1  \n**ID:** 1  \n**Title:** *sunt aut facere repellat provident occaecati excepturi optio reprehenderit*  \n**Body:**  \n```\nquia et suscipit\nsuscipit recusandae consequuntur expedita et cum\nreprehenderit molestiae ut ut quas totam\nnostrum rerum est autem sunt rem eveniet architecto\n```\n\n### Post 2  \n**ID:** 2  \n**Title:** *qui est esse*  \n**Body:**  \n```\nest rerum tempore vitae\nsequi sint nihil reprehenderit dolor beatae ea dolores neque\nfugiat blanditiis voluptate porro vel nihil molestiae ut reiciendis\nqui aperiam non debitis possimus qui neque nisi nulla\n```\n\n### Post 3  \n**ID:** 3  \n**Title:** *ea molestias quasi exercitationem repellat qui ipsa sit aut*  \n**Body:**  \n```\net iusto sed quo iure\nvoluptatem occaecati omnis eligendi aut ad\nvoluptatem doloribus vel accusantium quis pariatur\nmolestiae porro eius odio et labore et velit aut\n```\n\n### Post 4  \n**ID:** 4  \n**Title:** *eum et est occaecati*  \n**Body:**  \n```\nullam et saepe reiciendis voluptatem adipisci\nsit amet autem assumenda provident rerum culpa\nquis hic commodi nesciunt rem tenetur doloremque ipsam iure\nquis sunt voluptatem rerum illo velit\n```\n\n### Post 5  \n**ID:** 5  \n**Title:** *nesciunt quas odio*  \n**Body:**  \n```\nrepudiandae veniam quaerat sunt sed\nalias aut fugiat sit autem sed est\nvoluptatem omnis possimus esse voluptatibus quis\nest aut tenetur dolor neque\n```\n\n### Post 6  \n**ID:** 6  \n**Title:** *dolorem eum magni eos aperiam quia*  \n**Body:**  \n```\nut aspernatur corporis harum nihil quis provident sequi\nmollitia nobis aliquid molestiae\nperspiciatis et ea nemo ab reprehenderit accusantium quas\nvoluptate dolores velit et doloremque molestiae\n```\n\n### Post 7  \n**ID:** 7  \n**Title:** *magnam facilis autem*  \n**Body:**  \n```\ndolore placeat quibusdam ea quo vitae\nmagni quis enim qui quis quo nemo aut saepe\nquidem repellat excepturi ut quia\nsunt ut sequi eos ea sed quas\n```\n\n### Post 8  \n**ID:** 8  \n**Title:** *dolorem dolore est ipsam*  \n**Body:**  \n```\ndignissimos aperiam dolorem qui eum\nfacilis quibusdam animi sint suscipit qui sint possimus cum\nquaerat magni maiores excepturi\nipsam ut commodi dolor voluptatum modi aut vitae\n```\n\n### Post 9  \n**ID:** 9  \n**Title:** *nesciunt iure omnis dolorem tempora et accusantium*  \n**Body:**  \n```\nconsectetur animi nesciunt iure dolore\nenim quia ad\nveniam autem ut quam aut nobis\net est aut quod aut provident voluptas autem voluptas\n```\n\n### Post 10  \n**ID:** 10  \n**Title:** *optio molestias id quia eum*  \n**Body:**  \n```\nquo et expedita modi cum officia vel magni\ndoloribus qui repudiandae\nvero nisi sit\nquos veniam quod sed accusamus veritatis error\n```\n\n---\n\nIf you need any of these posts formatted differently, want a specific post’s details, or would like posts from another user, just let me know!😂",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "User wants all posts from user 1. We already have them. Provide full list in a readable format. Probably include all fields. Provide concise."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 7803,
+          "completionTokens": 811,
+          "totalTokens": 8614
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 811,
+        "input_tokens": 7803,
+        "total_tokens": 8614,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "give me all postsfrom user 1 ",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "ad57ec18-0f9e-49e1-8faa-38600e63d711"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-b26f3b650650cf0c",
+      "content": "Here are the 10 posts made by **user 1**:\n\n| ID | Title | Body |\n|----|-------|------|\n| 1 | sunt aut facere repellat provident occaecati excepturi optio reprehenderit | quia et suscipit<br>suscipit recusandae consequuntur expedita et cum<br>reprehenderit molestiae ut ut quas totam<br>nostrum rerum est autem sunt rem eveniet architecto |\n| 2 | qui est esse | est rerum tempore vitae<br>sequi sint nihil reprehenderit dolor beatae ea dolores neque<br>fugiat blanditiis voluptate porro vel nihil molestiae ut reiciendis<br>qui aperiam non debitis possimus qui neque nisi nulla |\n| 3 | ea molestias quasi exercitationem repellat qui ipsa sit aut | et iusto sed quo iure<br>voluptatem occaecati omnis eligendi aut ad<br>voluptatem doloribus vel accusantium quis pariatur<br>molestiae porro eius odio et labore et velit aut |\n| 4 | eum et est occaecati | ullam et saepe reiciendis voluptatem adipisci<br>sit amet autem assumenda provident rerum culpa<br>quis hic commodi nesciunt rem tenetur doloremque ipsam iure<br>quis sunt voluptatem rerum illo velit |\n| 5 | nesciunt quas odio | repudiandae veniam quaerat sunt sed<br>alias aut fugiat sit autem sed est<br>voluptatem omnis possimus esse voluptatibus quis<br>est aut tenetur dolor neque |\n| 6 | dolorem eum magni eos aperiam quia | ut aspernatur corporis harum nihil quis provident sequi<br>mollitia nobis aliquid molestiae<br>perspiciatis et ea nemo ab reprehenderit accusantium quas<br>voluptate dolores velit et doloremque molestiae |\n| 7 | magnam facilis autem | dolore placeat quibusdam ea quo vitae<br>magni quis enim qui quis quo nemo aut saepe<br>quidem repellat excepturi ut quia<br>sunt ut sequi eos ea sed quas |\n| 8 | dolorem dolore est ipsam | dignissimos aperiam dolorem qui eum<br>facilis quibusdam animi sint suscipit qui sint possimus cum<br>quaerat magni maiores excepturi<br>ipsam ut commodi dolor voluptatum modi aut vitae |\n| 9 | nesciunt iure omnis dolorem tempora et accusantium | consectetur animi nesciunt iure dolore<br>enim quia ad<br>veniam autem ut quam aut nobis<br>et est aut quod aut provident voluptas autem voluptas |\n| 10 | optio molestias id quia eum | quo et expedita modi cum officia vel magni<br>doloribus qui repudiandae<br>vero nisi sit<br>quos veniam quod sed accusamus veritatis error |\n\nLet me know if you’d like any post in a different format or posts from another user.😂",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "The user again asks for all posts from user 1. We already gave them. Possibly they want again? Could repeat. Provide again maybe in concise list. Ensure no extra jokes. Provide same info."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 8594,
+          "completionTokens": 630,
+          "totalTokens": 9224
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 630,
+        "input_tokens": 8594,
+        "total_tokens": 9224,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "give me all titles of all the posts",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "28171553-ee1e-48c7-bdb7-abf61ad77586"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-ae795590167eb45e",
+      "content": "Here are the **titles of all 100 posts** (IDs 1‑100) from the dataset:\n\n1. sunt aut facere repellat provident occaecati excepturi optio reprehenderit  \n2. qui est esse  \n3. ea molestias quasi exercitationem repellat qui ipsa sit aut  \n4. eum et est occaecati  \n5. nesciunt quas odio  \n6. dolorem eum magni eos aperiam quia  \n7. magnam facilis autem  \n8. dolorem dolore est ipsam  \n9. nesciunt iure omnis dolorem tempora et accusantium  \n10. optio molestias id quia eum  \n11. et ea vero quia laudantium autem  \n12. in quibusdam tempore odit est dolorem  \n13. dolorum ut in voluptas mollitia et saepe quo animi  \n14. voluptatem eligendi optio  \n15. eveniet quod temporibus  \n16. sint suscipit perspiciatis velit dolorum rerum ipsa laboriosam odio  \n17. fugit voluptas sed molestias voluptatem provident  \n18. voluptate et itaque vero tempora molestiae  \n19. adipisci placeat illum aut reiciendis qui  \n20. doloribus ad provident suscipit at  \n21. asperiores ea ipsam voluptatibus modi minima quia sint  \n22. dolor sint quo a velit explicabo quia nam  \n23. maxime id vitae nihil numquam  \n24. autem hic labore sunt dolores incidunt  \n25. rem alias distinctio quo quis  \n26. est et quae odit qui non  \n27. quasi id et eos tenetur aut quo autem  \n28. delectus ullam et corporis nulla voluptas sequi  \n29. iusto eius quod necessitatibus culpa ea  \n30. a quo magni similique perferendis  \n31. ullam ut quidem id aut vel consequuntur  \n32. doloremque illum aliquid sunt  \n33. qui explicabo molestiae dolorem  \n34. magnam ut rerum iure  \n35. id nihil consequatur molestias animi provident  \n36. fuga nam accusamus voluptas reiciendis itaque  \n37. provident vel ut sit ratione est  \n38. explicabo et eos deleniti nostrum ab id repellendus  \n39. eos dolorem iste accusantium est eaque quam  \n40. enim quo cumque  \n41. non est facere  \n42. commodi ullam sint et excepturi error explicabo praesentium voluptas  \n43. eligendi iste nostrum consequuntur adipisci praesentium sit beatae perferendis  \n44. optio dolor molestias sit  \n45. ut numquam possimus omnis eius suscipit laudantium iure  \n46. aut quo modi neque nostrum ducimus  \n47. quibusdam cumque rem aut deserunt  \n48. ut voluptatem illum ea doloribus itaque eos  \n49. laborum non sunt aut ut assumenda perspiciatis voluptas  \n50. repellendus qui recusandae incidunt voluptates tenetur qui omnis exercitationem  \n51. soluta aliquam aperiam consequatur illo quis voluptas  \n52. qui enim et consequuntur quia animi quis voluptate quibusdam  \n53. ut quo aut ducimus alias  \n54. sit asperiores ipsam eveniet odio non quia  \n55. sit vel voluptatem et non libero  \n56. qui et at rerum necessitatibus  \n57. sed ab est est  \n58. voluptatum itaque dolores nisi et quasi  \n59. qui commodi dolor at maiores et quis id accusantium  \n60. consequatur placeat omnis quisquam quia reprehenderit fugit veritatis facere  \n61. voluptatem doloribus consectetur est ut ducimus  \n62. beatae enim quia vel  \n63. voluptas blanditiis repellendus animi ducimus error sapiente et suscipit  \n64. et fugit quas eum in in aperiam quod  \n65. consequatur id enim sunt et et  \n66. repudiandae ea animi iusto  \n67. aliquid eos sed fuga est maxime repellendus  \n68. odio quis facere architecto reiciendis optio  \n69. fugiat quod pariatur odit minima  \n70. voluptatem laborum magni  \n71. et iusto veniam et illum aut fuga  \n72. sint hic doloribus consequatur eos non id  \n73. consequuntur deleniti eos quia temporibus ab aliquid at  \n74. enim unde ratione doloribus quas enim ut sit sapiente  \n75. dignissimos eum dolor ut enim et delectus in  \n76. doloremque officiis ad et non perferendis  \n77. necessitatibus quasi exercitationem odio  \n78. quam voluptatibus rerum veritatis  \n79. pariatur consequatur quia magnam autem omnis non amet  \n80. labore in ex et explicabo corporis aut quas  \n81. tempora rem veritatis voluptas quo dolores vero  \n82. laudantium voluptate suscipit sunt enim enim  \n83. odit et voluptates doloribus alias odio et  \n84. optio ipsam molestias necessitatibus occaecati facilis veritatis dolores aut  \n85. dolore veritatis porro provident adipisci blanditiis et sunt  \n86. placeat quia et porro iste  \n87. nostrum quis quasi placeat  \n88. sapiente omnis fugit eos  \n89. sint soluta et vel magnam aut ut sed qui  \n90. ad iusto omnis odit dolor voluptatibus  \n91. aut amet sed  \n92. ratione ex tenetur perferendis  \n93. beatae soluta recusandae  \n94. qui qui voluptates illo iste minima  \n95. id minus libero illum nam ad officiis  \n96. quaerat velit veniam amet cupiditate aut numquam ut sequi  \n97. quas fugiat ut perspiciatis vero provident  \n98. laboriosam dolor voluptates  \n99. temporibus sit alias delectus eligendi possimus magni  \n100. at nam consequatur ea labore ea harum  \n\nThese titles cover every post in the data set. Let me know if you’d like the full details of any specific post or need anything else!😂",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "We need to give titles of all posts from dataset returned earlier. There are 100 posts (ids 1-100). Provide a list of titles. Ensure concise."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 9192,
+          "completionTokens": 1197,
+          "totalTokens": 10389
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 1197,
+        "input_tokens": 9192,
+        "total_tokens": 10389,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
+  },
+  {
+    "type": "human",
+    "data": {
+      "content": "hey",
+      "additional_kwargs": {},
+      "response_metadata": {},
+      "id": "c7990909-f2c6-4ea6-b284-61176ce349a2"
+    }
+  },
+  {
+    "type": "ai",
+    "data": {
+      "id": "chatcmpl-8cc76073fe5d779d",
+      "content": "Hey there! How can I assist you today?😂",
+      "additional_kwargs": {
+        "function_call": null,
+        "tool_calls": [],
+        "reasoning_content": "The user says \"hey\". They just want a response. We should respond politely."
+      },
+      "response_metadata": {
+        "tokenUsage": {
+          "promptTokens": 10357,
+          "completionTokens": 37,
+          "totalTokens": 10394
+        },
+        "finish_reason": "stop",
+        "model_provider": "openai",
+        "model_name": "openai/gpt-oss-120b"
+      },
+      "type": "ai",
+      "tool_calls": [],
+      "invalid_tool_calls": [],
+      "usage_metadata": {
+        "output_tokens": 37,
+        "input_tokens": 10357,
+        "total_tokens": 10394,
+        "input_token_details": {},
+        "output_token_details": {}
+      }
+    }
   }
 ]

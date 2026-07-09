@@ -36,7 +36,6 @@ const searchProducts = tool(
     ).then((res) => res.json());
     // לוקחים עד 5 תוצאות ומחזירים שם ומחיר של כל מוצר
     return data.products
-      .slice(0, 5)
       .map((product) => `${product.title} - ${product.price}$`)
       .join("\n");
   },
@@ -46,6 +45,18 @@ const searchProducts = tool(
     schema: z.object({ query: z.string() }),
   },
 );
+
+const getPosts = tool(
+  async () => {
+    const data = await fetch(
+      `https://jsonplaceholder.typicode.com/posts`
+    ).then((res) => res.json());
+    return data;
+  },
+  {description: 'מחזיר רשימה של פוסטים מדומיינים', 
+  name: 'get_posts'}
+);
+
 
 const MEMORY_FILE = "memory.json";
 const SYSTEM_PROMPT_FILE = "system-prompt.json";
@@ -66,13 +77,13 @@ function saveMemory(messages) {
   writeFileSync(MEMORY_FILE, JSON.stringify(stored, null, 2), "utf8");
 }
 
-const tools = [searchProducts];
+const tools = [searchProducts, getPosts];
 const modelWithTools = model.bindTools(tools);
 
 // 3) צומת "agent": שולח את ההודעות למודל ומחזיר את תשובתו.
 async function callModel(state) {
   const answer = await modelWithTools.invoke(state.messages);
-  return { messages: [answer] };
+  return { messages: [answer]};
 }
 
 // 4) החלטה: אם המודל ביקש כלי -> נלך לצומת "tools". אחרת -> סוף.
@@ -96,6 +107,7 @@ function shouldContinue(state) {
 const app = new StateGraph(MessagesAnnotation)
   .addNode("agent", callModel)
   .addNode("tools", new ToolNode(tools))
+  
   .addEdge(START, "agent")
   .addConditionalEdges("agent", shouldContinue, { tools: "tools", [END]: END })
   .addEdge("tools", "agent")
